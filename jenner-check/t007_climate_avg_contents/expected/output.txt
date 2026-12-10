@@ -1,0 +1,80 @@
+                                                   The Jenner System             06:15 Thursday, December 10, 2026     1
+
+                                                 The DATASETS Procedure
+
+                          Data Set Name        WORK.QUERY             Observations          90
+                          Member Type          DATA                   Variables             5
+                          Engine               PARQUET                Indexes               0
+                          Created              12/10/2026 06:15:47    Observation Length    40
+                          Last Modified        12/10/2026 06:15:47    Deleted Observations  0
+                          Protection                                  Compressed            NO
+                          Data Set Type                               Sorted                NO
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  8192
+Max Obs per Page    203
+Filename            /tmp/work/r_35583d0b096444eca79e0e8c2f45b5bc/work/a6cededf-b576-4e4a-9c21-c1d761641b43/query.parquet
+Release Created     1.5.138
+Host Created        LINUX
+Inode Number        11893949
+Access Permission   rw-r--r--
+File Size (bytes)   4653
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                       #    Variable        Type    Len    Format
+
+                                       1    date            Num       8    DATE9.
+                                       3    humidity        Num       8
+                                       5    meanpressure    Num       8
+                                       2    meantemp        Num       8
+                                       4    wind_speed      Num       8
+
+
+                                                   The Jenner System             06:15 Thursday, December 10, 2026     2
+
+Obs    LIBNAME    MEMNAME    MEMLABEL    TYPEMEM    NAME            TYPE    LENGTH    VARNUM    LABEL    FORMAT
+
+ 1      WORK       QUERY                            date              1        8         1                DATE
+ 2      WORK       QUERY                            humidity          1        8         3
+ 3      WORK       QUERY                            meanpressure      1        8         5
+ 4      WORK       QUERY                            meantemp          1        8         2
+ 5      WORK       QUERY                            wind_speed        1        8         4
+
+Obs    FORMATL    FORMATD    INFORMAT    INFORML    INFORMD    JUST    NPOS    NOBS    ENGINE               CRDATE
+
+ 1        9          0                      0          0         1       0      90     PARQUET    10DEC26:06:15:47
+ 2        0          0                      0          0         1      16      90     PARQUET    10DEC26:06:15:47
+ 3        0          0                      0          0         1      32      90     PARQUET    10DEC26:06:15:47
+ 4        0          0                      0          0         1       8      90     PARQUET    10DEC26:06:15:47
+ 5        0          0                      0          0         1      24      90     PARQUET    10DEC26:06:15:47
+
+Obs              MODATE    DELOBS    IDXUSAGE    MEMTYPE    IDXCOUNT    PROTECT    FLAGS    COMPRESS    REUSE    SORTED
+
+ 1     10DEC26:06:15:47       0        NONE       DATA          0         ---       ---        NO        NO         .
+ 2     10DEC26:06:15:47       0        NONE       DATA          0         ---       ---        NO        NO         .
+ 3     10DEC26:06:15:47       0        NONE       DATA          0         ---       ---        NO        NO         .
+ 4     10DEC26:06:15:47       0        NONE       DATA          0         ---       ---        NO        NO         .
+ 5     10DEC26:06:15:47       0        NONE       DATA          0         ---       ---        NO        NO         .
+
+Obs    SORTEDBY    CHARSET    COLLATE    NODUPKEY    NODUPREC    ENCRYPT    POINTOBS    GENMAX    GENNUM    GENNEXT
+
+ 1         .                                NO          NO         NO         YES          0         .         .
+ 2         .                                NO          NO         NO         YES          0         .         .
+ 3         .                                NO          NO         NO         YES          0         .         .
+ 4         .                                NO          NO         NO         YES          0         .         .
+ 5         .                                NO          NO         NO         YES          0         .         .
+
+Obs    TRANSCOD
+
+ 1       YES
+ 2       YES
+ 3       YES
+ 4       YES
+ 5       YES
+

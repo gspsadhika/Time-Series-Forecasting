@@ -1,0 +1,52 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* weekly climate series standing in for STSM.CLIMATE_AVG: first 90 rows of CLIMATE_MAX.csv */
+5          libname stsm ".";
+NOTE: Library STSM assigned path=..
+6          data stsm.climate_avg;
+7            input date :yymmdd10. meantemp humidity wind_speed meanpressure;
+8            format date date9.;
+9            datalines;
+100          ;
+101        run;
+
+NOTE: The data set STSM.CLIMATE_AVG has 90 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+102
+103        PROC SQL;
+104        CREATE TABLE WORK.query AS
+105        SELECT 'date'n , meantemp , humidity , wind_speed , meanpressure FROM STSM.CLIMATE_AVG;
+106        RUN;
+NOTE: Table WORK.QUERY created, with 90 rows and 5 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.02 seconds
+      
+
+107        QUIT;
+108
+109        PROC DATASETS NOLIST NODETAILS;
+110        CONTENTS DATA=WORK.query OUT=WORK.details;
+111        RUN;
+112
+113        PROC PRINT DATA=WORK.details;
+NOTE: The data set WORK.DETAILS has 5 observations and 41 variables.
+NOTE: PROCEDURE DATASETS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+114        RUN;
+
+NOTE: There were 5 observations read from the data set WORK.DETAILS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

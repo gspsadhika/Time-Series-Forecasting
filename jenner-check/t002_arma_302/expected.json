@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-10T06:15:59.416685Z",
+  "_captured_run_id": "r_8f02347bee3e46f6b45438f2ecea5c5c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set STSM.CLIMATE_AVG has 90 observations and 5 variables.",
+    "NOTE: The data set WORK.PREPROCESSEDDATA has 90 observations and 5 variables.",
+    "NOTE: PROCEDURE SORT used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

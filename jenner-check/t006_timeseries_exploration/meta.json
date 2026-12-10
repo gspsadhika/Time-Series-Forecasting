@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_timeseries_exploration",
+  "source_file": "Time Series Exploration(Climate_AVG).sas",
+  "source_blob_sha": "35851f8f562a7fafa5629779772902f58c41222c",
+  "source_commit": "50c9a5bac1ee18548546d4e2e81097dd719a3a84",
+  "notes": "Script copied from the repo; STSM.CLIMATE_AVG replaced by a 90-row weekly sample of CLIMATE_MAX.csv loaded in autoexec.sas"
+}
