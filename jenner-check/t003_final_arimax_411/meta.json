@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_final_arimax_411",
+  "source_file": "FinalModel(ARIMAX(4,1,1)).sas",
+  "source_blob_sha": "8cc0c9748854bedc98766815db5fdd1ce257ced7",
+  "source_commit": "50c9a5bac1ee18548546d4e2e81097dd719a3a84",
+  "notes": "Script copied from the repo; STSM.CLIMATE_AVG replaced by a 90-row weekly sample of CLIMATE_MAX.csv loaded in autoexec.sas; trailing truncated %accuracy comment fragment removed (not valid SAS on its own)"
+}

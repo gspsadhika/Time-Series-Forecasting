@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_prewhitening_humidity",
+  "source_file": "Pre-whitening(humidity).sas",
+  "source_blob_sha": "0201babacd49e49414a1aa2c912e396c31db3346",
+  "source_commit": "50c9a5bac1ee18548546d4e2e81097dd719a3a84",
+  "notes": "Script copied from the repo; STSM.CLIMATE_AVG replaced by a 90-row weekly sample of CLIMATE_MAX.csv loaded in autoexec.sas"
+}

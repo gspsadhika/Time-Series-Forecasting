@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_arma_302",
+  "source_file": "ARMA(3,0,2).sas",
+  "source_blob_sha": "36ceea573f50fc941ae9778b1c21ab7e00e4f08e",
+  "source_commit": "50c9a5bac1ee18548546d4e2e81097dd719a3a84",
+  "notes": "Script copied from the repo; STSM.CLIMATE_AVG replaced by a 90-row weekly sample of CLIMATE_MAX.csv loaded in autoexec.sas; trailing truncated %accuracy comment fragment removed (not valid SAS on its own)"
+}

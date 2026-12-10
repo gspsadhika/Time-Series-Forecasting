@@ -1,0 +1,174 @@
+                                                   The Jenner System             06:15 Thursday, December 10, 2026     1
+
+
+                                              Name of Variable = humidity   
+
+                                            Mean of Working Series  73.03402
+                                            Standard Deviation      16.98795
+                                            Number of Observations        90
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6    186.04         6    <.0001     0.751     0.668     0.617     0.542     0.432     0.303
+              12    203.10        12    <.0001     0.184     0.052    -0.040    -0.138    -0.190    -0.266
+              18    276.76        18    <.0001    -0.346    -0.399    -0.370    -0.292    -0.264    -0.309
+
+                                             Maximum Likelihood Estimation               
+
+                                                   Standard              Approx          
+                              Parameter  Estimate     Error   t Value  Pr > |t|       Lag
+                              MU         74.30798   6.32555     11.75    <.0001         0
+                              MA1,1       0.33702   0.12798      2.63    0.0100         1
+                              AR1,1       0.88908   0.05973     14.89    <.0001         1
+
+                                             Constant Estimate    8.241914
+                                             Variance Estimate    118.8341
+                                             Std Error Estimate   10.90111
+                                             AIC                  689.3245
+                                             SBC                   696.824
+                                             Number of Residuals        90
+
+                                          Correlations of Parameter Estimates  
+
+                                        Parameter        MU     MA1,1     AR1,1
+                                        MU            1.000     0.014     0.000
+                                        MA1,1         0.014     1.000     0.621
+                                        AR1,1         0.000     0.621     1.000
+
+                                        Autocorrelation Check of Residuals                                
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6      4.37         4    0.3587    -0.017    -0.019     0.114     0.150     0.092     0.029
+              12      6.56        10    0.7660     0.003    -0.081    -0.043    -0.107    -0.003    -0.038
+              18     25.36        16    0.0637    -0.139    -0.249    -0.162     0.079     0.111    -0.208
+              24     32.08        22    0.0760    -0.159     0.136    -0.042     0.105    -0.017     0.007
+
+                                              Model for variable humidity
+
+                                              Estimated Mean  74.30798
+
+                                                Autoregressive Factors    
+
+                                             Factor 1:  1 - 0.88908 B**(1)
+
+                                                Moving Average Factors    
+
+                                             Factor 1:  1 - 0.33702 B**(1)
+
+
+                                              Name of Variable = meantemp   
+
+                                            Mean of Working Series   27.4451
+                                            Standard Deviation      7.576382
+                                            Number of Observations        90
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6    357.24         6    <.0001     0.930     0.883     0.839     0.757     0.683     0.604
+              12    419.26        12    <.0001     0.512     0.415     0.326     0.233     0.129     0.047
+              18    472.33        18    <.0001    -0.043    -0.140    -0.223    -0.290    -0.360    -0.429
+
+                                         Correlation of meantemp and humidity       
+
+                                   Number of Observations                         90
+                                   Variance of transformed series meantemp  8.725047
+                                   Variance of transformed series humidity  117.5355
+
+Both series have been prewhitened.
+
+                                      Crosscorrelation Check Between Series                               
+
+                                                 -------------------Crosscorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               5     29.86         6    <.0001    -0.421    -0.203    -0.026    -0.271    -0.127    -0.152
+              11     34.17        12    0.0006    -0.165    -0.125    -0.028     0.001    -0.045    -0.046
+              17     37.25        18    0.0049    -0.102     0.072    -0.035     0.066     0.007    -0.114
+
+                                             Maximum Likelihood Estimation                         
+
+                                         Standard              Approx                              
+                    Parameter  Estimate     Error   t Value  Pr > |t|       Lag  Variable     Shift
+                    MU         45.42905   2.97226     15.28    <.0001         0  meantemp         0
+                    NUM1       -0.24624   0.03964     -6.21    <.0001         0  humidity         0
+
+                                             Constant Estimate    45.42905
+                                             Variance Estimate     40.8099
+                                             Std Error Estimate   6.388263
+                                             AIC                  591.1896
+                                             SBC                  596.1892
+                                             Number of Residuals        90
+
+                                          Correlations of Parameter Estimates  
+
+                                                  Variable   meantemp  humidity
+                                                  Parameter        MU      NUM1
+                                        meantemp  MU            1.000    -0.974
+                                        humidity  NUM1         -0.974     1.000
+
+                                        Autocorrelation Check of Residuals                                
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6    300.16         6    <.0001     0.870     0.824     0.761     0.708     0.600     0.528
+              12    355.57        12    <.0001     0.450     0.388     0.327     0.232     0.161     0.086
+              18    392.86        18    <.0001     0.032    -0.078    -0.164    -0.216    -0.300    -0.397
+              24    642.73        24    <.0001    -0.473    -0.528    -0.589    -0.616    -0.639    -0.648
+
+                             Crosscorrelation Check of Residuals with Input humidity                      
+
+                                                 -------------------Crosscorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               5      7.81         6    0.2523     0.273     0.075     0.078    -0.016     0.016    -0.005
+              11     15.49        12    0.2155    -0.069    -0.094    -0.116    -0.106    -0.164    -0.143
+              17     40.29        18    0.0019    -0.193    -0.181    -0.286    -0.252    -0.171    -0.176
+              23     56.90        24    0.0002    -0.187    -0.233    -0.165    -0.196    -0.121    -0.123
+
+                                              Model for variable meantemp 
+
+                                             Estimated Intercept  45.42905
+
+                                                    Input Number 1           
+
+                                          Input Variable             humidity
+                                          Overall Regression Factor  -0.24624
+
+                                               Outlier Detection Summary    
+
+                                           Maximum number searched         1
+                                           Number found                    1
+                                           Significance used            0.05
+
+                                                 Outlier Details                   
+
+                                                                             Approx
+                                    Obs  Type      Estimate  Chi-Square  Prob>ChiSq
+                                     76  Shift      6.39315        8.22      0.0041
+
+                                         Forecasts for variable meantemp           
+
+                                                              95% Confidence Limits
+                                    Obs  Forecast  Std Error                       
+                                     91   27.2916     6.9293     13.7104    40.8728
+                                     92   27.2738     7.0860     13.3855    41.1621
+                                     93   27.2580     7.2075     13.1317    41.3843
+                                     94   27.2440     7.3020     12.9322    41.5557
+                                     95   27.2315     7.3759     12.7749    41.6880
+                                     96   27.2204     7.4338     12.6504    41.7904
+                                     97   27.2105     7.4793     12.5514    41.8696
+                                     98   27.2017     7.5150     12.4726    41.9309
+                                     99   27.1939     7.5431     12.4097    41.9782
+                                    100   27.1870     7.5653     12.3593    42.0147
+                                    101   27.1808     7.5827     12.3189    42.0427
+                                    102   27.1753     7.5965     12.2864    42.0643
+
